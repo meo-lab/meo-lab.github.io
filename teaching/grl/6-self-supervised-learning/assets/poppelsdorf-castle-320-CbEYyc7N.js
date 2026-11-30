@@ -1,0 +1,1 @@
+var e=`/teaching/grl/6-self-supervised-learning/assets/poppelsdorf-castle-320-Ctk_ZqDU.jpg`;export{e as t};
