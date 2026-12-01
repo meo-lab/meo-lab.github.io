@@ -1,0 +1,1 @@
+var e=`/teaching/grl/6-self-supervised-learning/assets/s2-original-BxME1NbH.png`;export{e as t};
