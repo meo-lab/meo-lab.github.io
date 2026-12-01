@@ -1,0 +1,1 @@
+import"../index-CS-jQImu.js";import"../useDrawings-DBNHK19F.js";var e=`/teaching/grl/5-generalization/assets/uni-bonn-logo-BMvlYf2U.svg`;export{e as t};
